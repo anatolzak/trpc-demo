@@ -1,0 +1,17 @@
+{
+  "name": "@org/client",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "src/client.ts",
+  "scripts": {
+    "dev": "tsx --watch src/client.ts",
+    "type-check": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@org/api": "*",
+    "@trpc/client": "^11.7.2"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  }
+}
